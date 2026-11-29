@@ -719,6 +719,22 @@
         "Progresso"
       ],
       "year": 1561
+    },
+    {
+      "slug": "parmenide",
+      "title": "Parmenide",
+      "sub": "Parmenide di Elea · 515–450 a.C. circa",
+      "date": "20261129",
+      "img": "parmenide.jpg",
+      "quote": "L'essere è e non può non essere",
+      "center": "Essere",
+      "chips": [
+        "Verità",
+        "Essere",
+        "Ragione",
+        "Dimostrazione"
+      ],
+      "year": -515
     }
   ],
   "libri": [
