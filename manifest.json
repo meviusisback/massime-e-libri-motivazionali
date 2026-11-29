@@ -739,6 +739,21 @@
   ],
   "libri": [
     {
+      "slug": "psicologia-del-denaro",
+      "title": "La psicologia dei soldi (The Psychology of Money)",
+      "author": "Morgan Housel",
+      "date": "20261129",
+      "year": 2020,
+      "topic": "Successo",
+      "center": "Comportamento",
+      "chips": [
+        "Nessuno è pazzo",
+        "Enough",
+        "Interesse composto",
+        "Ricchezza invisibile"
+      ]
+    },
+    {
       "slug": "crucial-conversations",
       "title": "Crucial Conversations (Conversazioni cruciali)",
       "author": "Kerry Patterson, Joseph Grenny, Ron McMillan e Al Switzler",
