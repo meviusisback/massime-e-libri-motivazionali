@@ -755,6 +755,21 @@
   ],
   "libri": [
     {
+      "slug": "osare-in-grande",
+      "title": "Osare in grande (Daring Greatly)",
+      "author": "Brené Brown",
+      "date": "20261130",
+      "year": 2012,
+      "topic": "Emozioni",
+      "center": "Vulnerabilità",
+      "chips": [
+        "Vulnerabilità è coraggio",
+        "Mai abbastanza",
+        "Colpa non vergogna",
+        "Scendi nell'arena"
+      ]
+    },
+    {
       "slug": "psicologia-del-denaro",
       "title": "La psicologia dei soldi (The Psychology of Money)",
       "author": "Morgan Housel",
