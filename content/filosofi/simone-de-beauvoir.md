@@ -72,15 +72,15 @@ Negli anni Novanta Judith Butler, la teorica del genere come «performance», ri
 
 Rispondi in chat con es. 1B 2A 3C 4D 5A (usa «-» per le risposte che salti, es. 1B 2- 3C 4A 5D):
 
-1. Che cosa significa «Donne non si nasce, si diventa»? A) Che il corpo non conta nulla. B) Che il femminile è costruito dalla civiltà — educazione, leggi, lavoro, miti — e non dettato dalla sola biologia. C) Che bisogna andare a scuola per essere donne. D) Che la biologia dimostra l'inferiorità femminile.
-2. Chi è «l'Altro» nella teoria di Beauvoir? A) Lo straniero in senso geografico. B) La donna, definita sempre in relazione all'uomo-Soggetto: figlia di, moglie di, madre di. C) Il nemico politico. D) Dio, l'Altro assoluto.
-3. Perché il lavoro è decisivo per la libertà femminile? A) Perché rende ricchi. B) Perché solo l'indipendenza economica dissolve la dipendenza e rende la libertà concreta invece che astratta. C) Perché le donne lavorano meglio degli uomini. D) Perché lo impone la legge.
+1. Che cosa significa «Donne non si nasce, si diventa»? A) Che il corpo non conta nulla. B) Che bisogna andare a scuola per essere donne. C) Che il femminile è costruito dalla civiltà — educazione, leggi, lavoro, miti — e non dettato dalla sola biologia. D) Che la biologia dimostra l'inferiorità femminile.
+2. Chi è «l'Altro» nella teoria di Beauvoir? A) La donna, definita sempre in relazione all'uomo-Soggetto: figlia di, moglie di, madre di. B) Lo straniero in senso geografico. C) Il nemico politico. D) Dio, l'Altro assoluto.
+3. Perché il lavoro è decisivo per la libertà femminile? A) Perché rende ricchi. B) Perché le donne lavorano meglio degli uomini. C) Perché lo impone la legge. D) Perché solo l'indipendenza economica dissolve la dipendenza e rende la libertà concreta invece che astratta.
 4. Che cos'è la «malafede» nell'etica dell'ambiguità? A) Mentire agli altri per interesse. B) Nascondersi dietro alibi — Dio, natura, sistema, «così fan tutti» — per non assumersi la propria libertà e responsabilità. C) Tradire il partner. D) Copiare a scuola.
-5. Com'era il patto tra Beauvoir e Sartre? A) Un matrimonio tradizionale. B) Un amore «necessario» tra due libertà, con trasparenza radicale e vite indipendenti, senza giuramenti di esclusiva. C) Una relazione segreta. D) Un contratto economico per dividere i diritti d'autore.
+5. Com'era il patto tra Beauvoir e Sartre? A) Un matrimonio tradizionale. B) Una relazione segreta. C) Un amore «necessario» tra due libertà, con trasparenza radicale e vite indipendenti, senza giuramenti di esclusiva. D) Un contratto economico per dividere i diritti d'autore.
 
 ## Soluzioni
 
-1B – 2B – 3B – 4B – 5B. Il femminile è un prodotto della civiltà, non un destino biologico (1B); la donna è stata posta come l'Altro dell'uomo-Soggetto (2B); solo il reddito proprio rende la libertà concreta e dissolve la dipendenza (3B); la malafede è il rifugio negli alibi contro la responsabilità della scelta (4B); il patto del 1929 univa amore necessario e libertà reciproca (5B).
+1C – 2A – 3D – 4B – 5C. Il femminile è un prodotto della civiltà, non un destino biologico (1C); la donna è stata posta come l'Altro dell'uomo-Soggetto (2A); solo il reddito proprio rende la libertà concreta e dissolve la dipendenza (3D); la malafede è il rifugio negli alibi contro la responsabilità della scelta (4B); il patto del 1929 univa amore necessario e libertà reciproca (5C).
 
 ## Ripasso breve
 
