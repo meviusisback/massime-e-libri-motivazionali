@@ -771,6 +771,21 @@
   ],
   "libri": [
     {
+      "slug": "regola-dei-5-secondi",
+      "title": "La regola dei 5 secondi (The 5 Second Rule)",
+      "author": "Mel Robbins",
+      "date": "20261201",
+      "year": 2017,
+      "topic": "Successo e azione",
+      "center": "Coraggio",
+      "chips": [
+        "Finestra di 5 secondi",
+        "Mai voglia di farlo",
+        "Rituale di partenza",
+        "Governa la mente"
+      ]
+    },
+    {
       "slug": "osare-in-grande",
       "title": "Osare in grande (Daring Greatly)",
       "author": "Brené Brown",
