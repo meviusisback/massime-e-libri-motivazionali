@@ -767,6 +767,22 @@
         "Mondo-della-vita"
       ],
       "year": 1859
+    },
+    {
+      "slug": "antonio-gramsci",
+      "title": "Antonio Gramsci",
+      "sub": "Antonio Gramsci · 1891–1937",
+      "date": "20261202",
+      "img": "antonio-gramsci.jpg",
+      "quote": "Odio gli indifferenti",
+      "center": "Impegno",
+      "chips": [
+        "Indifferenza",
+        "Egemonia",
+        "Intellettuali",
+        "Senso comune"
+      ],
+      "year": 1891
     }
   ],
   "libri": [
