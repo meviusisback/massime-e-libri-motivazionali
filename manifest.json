@@ -787,6 +787,21 @@
   ],
   "libri": [
     {
+      "slug": "the-one-thing",
+      "title": "The ONE Thing (Una cosa sola)",
+      "author": "Gary Keller con Jay Papasan",
+      "date": "20261202",
+      "year": 2013,
+      "topic": "Carriera e focus",
+      "center": "Una cosa sola",
+      "chips": [
+        "Domanda focalizzante",
+        "Effetto domino",
+        "Time blocking",
+        "Sei bugie"
+      ]
+    },
+    {
       "slug": "regola-dei-5-secondi",
       "title": "La regola dei 5 secondi (The 5 Second Rule)",
       "author": "Mel Robbins",
