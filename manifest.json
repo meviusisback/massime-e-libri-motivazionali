@@ -819,6 +819,21 @@
   ],
   "libri": [
     {
+      "slug": "mangia-quella-rana",
+      "title": "Mangia quella rana! (Eat That Frog!)",
+      "author": "Brian Tracy",
+      "date": "20261205",
+      "year": 2001,
+      "topic": "Carriera e produttività",
+      "center": "Rana",
+      "chips": [
+        "Rana per prima",
+        "Regola 80/20",
+        "Metodo ABCDE",
+        "Procrastinazione creativa"
+      ]
+    },
+    {
       "slug": "pitch-anything",
       "title": "Pitch Anything (Il metodo innovativo per comunicare, convincere e farsi dire sempre di sì)",
       "author": "Oren Klaff",
