@@ -787,6 +787,21 @@
   ],
   "libri": [
     {
+      "slug": "pitch-anything",
+      "title": "Pitch Anything (Il metodo innovativo per comunicare, convincere e farsi dire sempre di sì)",
+      "author": "Oren Klaff",
+      "date": "20261205",
+      "year": 2011,
+      "topic": "Vendite e persuasione",
+      "center": "Frame",
+      "chips": [
+        "Controllo del frame",
+        "Croc brain",
+        "Diventa il premio",
+        "Metodo STRONG"
+      ]
+    },
+    {
       "slug": "the-one-thing",
       "title": "The ONE Thing (Una cosa sola)",
       "author": "Gary Keller con Jay Papasan",
