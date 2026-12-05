@@ -799,6 +799,22 @@
         "Pacifismo"
       ],
       "year": 1872
+    },
+    {
+      "slug": "talete-di-mileto",
+      "title": "Talete di Mileto",
+      "sub": "Talete di Mileto · 624 ca.–545 ca. a.C.",
+      "date": "20261206",
+      "img": "talete-di-mileto.jpg",
+      "quote": "Il principio di tutte le cose è l'acqua",
+      "center": "Principio",
+      "chips": [
+        "Acqua",
+        "Archè",
+        "Natura",
+        "Misura"
+      ],
+      "year": -624
     }
   ],
   "libri": [
