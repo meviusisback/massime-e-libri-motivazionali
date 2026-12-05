@@ -783,6 +783,22 @@
         "Senso comune"
       ],
       "year": 1891
+    },
+    {
+      "slug": "bertrand-russell",
+      "title": "Bertrand Russell",
+      "sub": "Bertrand Russell · 1872–1970",
+      "date": "20261205",
+      "img": "bertrand-russell.jpg",
+      "quote": "Gli stupidi sono sicurissimi, gli intelligenti pieni di dubbi",
+      "center": "Dubbio",
+      "chips": [
+        "Sicumera",
+        "Logica",
+        "Felicità",
+        "Pacifismo"
+      ],
+      "year": 1872
     }
   ],
   "libri": [
