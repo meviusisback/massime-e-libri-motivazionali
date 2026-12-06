@@ -815,6 +815,22 @@
         "Misura"
       ],
       "year": -624
+    },
+    {
+      "slug": "george-berkeley",
+      "title": "George Berkeley",
+      "sub": "George Berkeley · 1685–1753",
+      "date": "20261206",
+      "img": "george-berkeley.jpg",
+      "quote": "Esistere è essere percepito",
+      "center": "Percezione",
+      "chips": [
+        "Esse est percipi",
+        "Idee",
+        "Materia negata",
+        "Dio garante"
+      ],
+      "year": 1685
     }
   ],
   "libri": [
