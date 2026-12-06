@@ -835,6 +835,21 @@
   ],
   "libri": [
     {
+      "slug": "ego-e-il-nemico",
+      "title": "Ego è il nemico (Ego Is the Enemy)",
+      "author": "Ryan Holiday",
+      "date": "20261206",
+      "year": 2016,
+      "topic": "Successo e crescita personale",
+      "center": "Ego",
+      "chips": [
+        "Parla meno, lavora di più",
+        "Fare non apparire",
+        "Strategia della tela",
+        "Scopo non passione"
+      ]
+    },
+    {
       "slug": "mangia-quella-rana",
       "title": "Mangia quella rana! (Eat That Frog!)",
       "author": "Brian Tracy",
