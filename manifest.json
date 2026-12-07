@@ -851,6 +851,21 @@
   ],
   "libri": [
     {
+      "slug": "bargaining-for-advantage",
+      "title": "Bargaining for Advantage (Strategie di negoziazione per persone ragionevoli)",
+      "author": "G. Richard Shell",
+      "date": "20261207",
+      "year": 1999,
+      "topic": "Negoziazione",
+      "center": "Conosci te stesso",
+      "chips": [
+        "Cinque stili",
+        "Sei fondamenta",
+        "Piano B",
+        "Quattro passi"
+      ]
+    },
+    {
       "slug": "ego-e-il-nemico",
       "title": "Ego è il nemico (Ego Is the Enemy)",
       "author": "Ryan Holiday",
